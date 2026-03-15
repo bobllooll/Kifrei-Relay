@@ -1,0 +1,17 @@
+{
+  "name": "notification-relay",
+  "version": "1.0.0",
+  "description": "Relays Firestore broadcasts to FCM topics",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

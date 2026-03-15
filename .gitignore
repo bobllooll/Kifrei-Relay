@@ -1,0 +1,17 @@
+# Local environment variables
+.env
+
+# Firebase Service Account Key
+serviceAccountKey.json
+
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
