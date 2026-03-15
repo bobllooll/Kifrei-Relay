@@ -6,7 +6,7 @@ dotenv.config();
 // Initialize Firebase Admin
 // The service account JSON can be provided as an env var (stringified JSON)
 let serviceAccount;
-try {
+try { 
   if (process.env.FIREBASE_SERVICE_ACCOUNT) {
     serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
   } else {
